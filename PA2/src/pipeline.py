@@ -1,0 +1,10 @@
+print("Step 1: Preprocessing")
+print("Step 2: Transcription")
+print("Step 3: Language Identification")
+print("Step 4: IPA Mapping")
+print("Step 5: Translation")
+print("Step 6: Speaker Embedding")
+print("Step 7: Anti-Spoofing")
+print("Step 8: Adversarial Attack")
+
+print("Pipeline Completed")

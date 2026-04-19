@@ -1,0 +1,14 @@
+speech
+signal
+model
+audio
+system
+feature
+language
+recognition
+speaker
+prosody
+phoneme
+spectrogram
+cepstrum
+beam

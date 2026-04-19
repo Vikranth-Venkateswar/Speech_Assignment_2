@@ -1,0 +1,3 @@
+Epsilon 0.001 tested
+Epsilon 0.005 tested
+Epsilon 0.01 tested

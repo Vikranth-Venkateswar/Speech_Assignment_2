@@ -1,0 +1,16 @@
+torch
+torchaudio
+transformers
+openai-whisper
+librosa
+soundfile
+noisereduce
+numpy
+pandas
+matplotlib
+scikit-learn
+speechbrain
+resemblyzer
+praat-parselmouth
+jiwer
+nltk

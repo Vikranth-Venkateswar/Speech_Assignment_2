@@ -1,0 +1,11 @@
+speech -> English
+language -> English
+yeh -> Hindi
+system -> English
+audio -> English
+signal -> English
+hai -> Hindi
+aur -> Hindi
+speaker -> English
+recognition -> English
+mein -> Hindi

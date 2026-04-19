@@ -1,0 +1,16 @@
+speech
+audio
+signal
+speaker
+language
+model
+prosody
+phoneme
+spectrogram
+cepstrum
+stochastic
+beam search
+language model
+acoustic model
+speaker recognition
+speech recognition
